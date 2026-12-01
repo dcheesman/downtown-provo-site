@@ -111,7 +111,8 @@
 
 	<footer>
 		<div class="container">
-			<p>&copy; 2026 Downtown Provo Inc.</p>
+			<p>&copy; <span class="year">2026</span> Downtown Provo Inc.</p>
+			<script>document.querySelectorAll(".year").forEach(e => e.textContent = new Date().getFullYear());</script>
 		</div>
 	</footer>
 
